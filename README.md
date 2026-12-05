@@ -24,4 +24,4 @@ I am a Mechanical Engineering undergraduate and Undergraduate Research Assistant
 
 I am pursuing a **B.S. in Mechanical Engineering** through the [Ingram School of Engineering](https://www.engineering.txst.edu/) at Texas State University, with expected graduation in **2029**.
 
-[Portfolio](https://pranjold.github.io) · [LinkedIn](https://www.linkedin.com/in/irfan-sarwar-pranjol-aaa703380)
+[Portfolio](https://pranjold.github.io) · [Google Scholar](https://scholar.google.com/citations?user=ABEZEkMAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/irfan-sarwar-pranjol-aaa703380)
